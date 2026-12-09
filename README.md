@@ -122,6 +122,6 @@ A digital system to record, track and manage student attendance.
 ## 📫 Let's Connect
 
 - 📧 Email: kit28.24bad087@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/YOUR-LINKEDIN-ID](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+- 💼 LinkedIn:(https://www.linkedin.com/in/madhaiyan-v-70b40a347/)
 
 <p align="center"><i>Let's learn, collaborate and build something impactful. ✨</i></p>
